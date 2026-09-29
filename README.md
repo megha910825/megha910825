@@ -18,13 +18,9 @@
 <a href="mailto:bansalmegha.259@gmail.com">
   <img src="https://img.shields.io/badge/Email-bansalmegha.259@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" />
 </a>
-<img src="https://img.shields.io/badge/Open_to-Worldwide_Remote-brightgreen?style=flat-square" />
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=flat-square&color=0078D4" />
+
 
 </div>
-
----
-
 
 ---
 
@@ -98,7 +94,7 @@ Each repo has a full README, architecture diagram, and working code
 🤖 AI PR Review Agent	Azure	Python + AKS + GitHub Actions	Reduces review cycles — live in production
 
 ## 📊 GitHub Stats
-<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" width="48%" /> <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" width="48%" /> </p> <p align="center"> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="42%" /> </p>
+<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=megha910825&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" width="48%" /> <img src="https://github-readme-streak-stats.herokuapp.com/?user=megha910825&theme=tokyonight&hide_border=true" width="48%" /> </p> <p align="center"> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=megha910825&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="42%" /> </p>
 
 ## 🌍 Let's Connect
 <p align="left"> <a href="https://linkedin.com/in/meghabansaldevops"> <img src="https://img.shields.io/badge/LinkedIn-Megha_Bansal-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /> </a> <a href="mailto:bansalmegha.259@gmail.com"> <img src="https://img.shields.io/badge/Email-bansalmegha.259@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /> </a> </p>
