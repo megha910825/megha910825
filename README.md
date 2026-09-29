@@ -8,7 +8,7 @@
 
 <br/>
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=0078D4&center=true&vCenter=true&width=850&lines=11+years+in+Software+%7C+8+years+DevOps+%26+Platform+Engineering;Built+CI%2FCD+pipelines+adopted+across+60%2B+projects;CKA+%7C+CKS+%7C+AZ-400+%7C+AZ-104+%7C+Terraform+Associate;Multi-Cloud+%7C+DevSecOps+%7C+Observability+%7C+IaC;Open+to+Worldwide+Remote+Opportunities+🌍)
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=0078D4&center=true&vCenter=true&width=850&lines=12+years+in+Software+%7C+9+years+DevOps+%26+Platform+Engineering;Built+CI%2FCD+pipelines+adopted+across+60%2B+projects;CKA+%7C+CKS+%7C+AZ-400+%7C+AZ-104+%7C+Terraform+Associate;Multi-Cloud+%7C+DevSecOps+%7C+Observability+%7C+IaC;Open+to+Worldwide+Remote+Opportunities+🌍)
 
 <br/>
 
