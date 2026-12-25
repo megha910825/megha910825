@@ -64,9 +64,11 @@ inbound internet traffic.
 
 - Certified Kubernetes Administrator (CKA)
 - Certified Kubernetes Security Specialist (CKS)
+- Microsoft Certified: Azure Solutions Architect Expert
 - Microsoft Certified: DevOps Engineer Expert (AZ-400)
 - Microsoft Certified: Azure Administrator Associate (AZ-104)
 - Microsoft Certified: Azure Fundamentals (AZ-900)
+- GitHub Actions Certification
 - HashiCorp Certified: Terraform Associate
 - AWS Certified Solutions Architect – Associate *(in progress)*
 
